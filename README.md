@@ -4,7 +4,7 @@ Turn a working feature into a handoff a teammate can verify. Ask your coding age
 
 ## Install from a clone
 
-In a terminal, clone this repository using its GitHub **Code → HTTPS** address. From inside the resulting repin directory, run one command for your agent (macOS or Linux).
+Run `git clone https://github.com/Jawad-o0/repin.git` and then `cd repin`. From inside the resulting repin directory, run one command for your agent (macOS or Linux).
 
 | Agent | Install for your user | Example prompt in the project you want to document |
 | --- | --- | --- |
@@ -26,6 +26,8 @@ Open [examples/booking](examples/booking) as your agent's project. Try these pro
 | diagram | Draw the implemented cancellation workflow. | The editable diagram should show both the draft success path and rejection path, with links to their source. |
 
 Run the included example test from the repository root with `python3 -m unittest discover -s examples/booking`. It passes even though the guide conflicts with the implementation. That discrepancy is the point of the demo.
+
+See the [worked feature handoff and diagram](examples/booking-handoff.md), [diagram notation and layout guide](references/diagrams.md), and [mode-specific review criteria](references/workflows.md).
 
 ## Learn or plan a feature
 

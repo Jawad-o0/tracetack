@@ -20,21 +20,31 @@ For an idea without a repository, start from the supplied brief. Label proposed 
 
 ## doc
 
+Read the [mode guide](references/workflows.md#document-a-feature) for the applicable rules and completion checks.
+
 Use the user's requested format, audience and scope. Default to a short Markdown handoff. Cover the trigger, actor, successful outcome and the meaningful exceptions that a reader needs to operate, change or test the feature. Show where the behavior lives and how someone could reproduce it. Add a setup section, requirements table or diagram only when the task warrants it. For a proposed feature explicitly label intended behavior. Update an existing relevant guide when requested. For a new file follow the repository's documentation layout, or use docs/<feature>.md.
 
 ## diagram
+
+Read the [mode guide](references/diagrams.md) for the applicable rules and completion checks.
 
 Choose the view by the question. External exchanges suggest context, actor goals suggest use cases, structure suggests class, calls over time suggest sequence, decisions in a workflow suggest activity, and allowed changes of a single object suggest state. Honor an explicit choice. Default to editable Mermaid inside Markdown. Use PlantUML when formal UML notation is required and Mermaid flowcharts would be a loose approximation. Include a short source map outside the diagram linking important participants, decisions or transitions to their evidence. Keep inferred or proposed paths visibly labelled. Check every edge against the source, including failure paths. Validate with an available renderer when practical and describe what was checked accurately.
 
 ## check
 
+Read the [mode guide](references/workflows.md#check-for-drift) for the applicable rules and completion checks.
+
 Review by default. Report the affected rule, conflicting evidence, practical effect and smallest correction or open decision. Prioritize discrepancies that could mislead a reader or change a release decision. Include missing coverage when material. Distinguish “contradicted” from “no supporting evidence found in the inspected scope.” Where everything agrees, name the rule and scope actually checked. For a requested repair, update the agreed artifacts and verify their consistency. A documentation request alone does not authorize changing application behavior.
 
 ## learn
 
+Read the [mode guide](references/workflows.md#teach-through-an-example) for the applicable rules and completion checks.
+
 Teach one engineering decision through a feature the learner cares about. Use their requested language and level. Start from a user action, state one rule in plain language, and ask the learner to predict a concrete outcome before showing the implementation. In guided mode pause for their prediction. In self-study mode include the answer below the exercise. Trace the rule to a small piece of code and a test, then ask the learner to change one condition and explain which requirement, code path and assertion would change. Give feedback on their reasoning. When there is no project yet, use a clearly labelled hypothetical example or the bundled booking exercise. Build toward the user's learning goal one step at a time, from requirement to design, implementation and verification. A teaching prompt normally produces a conversation or exercise. Modify the learner's project when they request an implementation.
 
 ## plan
+
+Read the [mode guide](references/workflows.md#plan-a-pilot) for the applicable rules and completion checks.
 
 Turn an idea or change into a first release a small team can demonstrate. Identify the first user, the problem they experience, the team's available time and the decision most likely to waste work if guessed. Reuse details already supplied. Ask a focused question if its answer changes scope. Offer a provisional plan while that decision is open.
 
