@@ -114,3 +114,7 @@ A useful answer points to the project file behind a claim. If TraceTack finds a 
 Built by [Jawad Ali](https://github.com/Jawad-o0). Have an example where TraceTack missed a rule or asked a confusing question? [Open an issue](https://github.com/Jawad-o0/tracetack/issues) with a small example you can share publicly.
 
 [MIT license](LICENSE)
+
+### When the project changes
+
+Try `$tracetack /check since handoff` on a guide created with a source revision. TraceTack compares the rule you documented with the code you have today. A renamed file may need a new link. A new cancellation policy may need a different sentence and a new test. You can try both cases in the [maintainer exercises](evaluations/README.md).
