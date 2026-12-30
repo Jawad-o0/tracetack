@@ -1,44 +1,89 @@
 # Repin
 
-Turn a working feature into a handoff a teammate can verify. Ask your coding agent for a guide, an editable diagram, or a check of what the docs say against what the application does. Learners can work through a real feature one decision at a time. Small teams can turn an idea into a testable first release.
+**What does this app actually do?** Ask Repin in everyday language. It helps your AI assistant trace the answer through a software project, explain it to a teammate, and show where the answer came from.
 
-## Install from a clone
+![Repin booking example. The guide says guests can cancel a confirmed booking. The code allows only draft bookings. The team decides which rule guests should rely on.](assets/booking-demo.svg)
 
-Run `git clone https://github.com/Jawad-o0/repin.git` and then `cd repin`. From inside the resulting repin directory, run one command for your agent (macOS or Linux).
+**[Explore the booking example](examples/booking-handoff.md)** · **[Try the beginner exercise](examples/learning-and-planning.md#learn)** · **[Set up Repin](#set-up-repin)**
 
-| Agent | Install for your user | Example prompt in the project you want to document |
+## See it work before installing anything
+
+Imagine you run a booking service. A guest calls to cancel. Your guide says they can, but the app refuses. You want to know what to tell them.
+
+In the [sample project](examples/booking), Repin can point you to the exact rule that blocks cancellation. It can also show why the existing automated check passed: the check tried cancelling a *draft*, while your guest had a *confirmed* booking. Now your team has a specific decision to make. Should the app accept that cancellation, or should the guide promise less?
+
+## Five things you can ask
+
+| When you want to… | Try saying… | Mode |
 | --- | --- | --- |
-| Codex | `mkdir -p ~/.agents/skills && ln -s "$PWD" ~/.agents/skills/repin` | `$repin doc how bookings are cancelled for a new teammate` |
-| Claude Code | `mkdir -p ~/.claude/skills && ln -s "$PWD" ~/.claude/skills/repin` | `/repin diagram the booking cancellation workflow` |
+| Explain a feature to a teammate | “Write a short booking guide for the person answering customer calls.” | `/doc` |
+| See how something works | “Draw what happens when a guest tries to cancel.” | `/diagram` |
+| Check a promise | “Does our cancellation guide match what the app allows?” | `/check` |
+| Learn how people build software | “Teach me how the booking rule works. Assume I’m new. Ask me one question at a time.” | `/learn` |
+| Decide what a small team can build | “Two of us have one week to reduce cancellation calls. What should we try first?” | `/plan` |
 
-Start a new agent session in your target project. The link points to your clone, so pulling updates updates the installed skill. If a link already exists, inspect its target before changing it. On systems where symlinks are unavailable, copy the repo folder to your agent's skills directory under the name repin. Other agents that can read Markdown instructions can use [SKILL.md](SKILL.md) directly.
+For the first three, open the project folder you want your assistant to read. For learning and planning, an idea is enough to start. You can ask for explanations in your own language, including Roman Urdu.
 
-Inside the Repin prompt you can write `/doc`, `/diagram`, `/check`, `/learn` or `/plan`. For example, type `$repin /check booking cancellation` in Codex. These are modes of one skill. The host controls which top-level slash commands appear in its menu.
+## Set up Repin
 
-## Try it in two minutes
+Repin is a **skill**: a folder of instructions that an AI assistant can follow. To use it on your own work, you need **Codex** or **Claude Code** set up on your computer and access to the project you want to explore. Reading the examples on this page is free and requires no installation.
 
-Open [examples/booking](examples/booking) as your agent's project. Try these prompts individually using the invocation above.
+<details>
+<summary><strong>Download and install without terminal commands</strong></summary>
 
-| Mode | Prompt | What to inspect |
-| --- | --- | --- |
-| check | Check the cancellation guide against code and tests. | The guide allows cancellation of confirmed bookings. The implementation rejects them. The existing test exercises only draft bookings. |
-| doc | Write a handoff for the current cancellation behavior. | The handoff should explain the exception, cite the function and flag the guide conflict. The author of the business rule decides which behavior is intended. |
-| diagram | Draw the implemented cancellation workflow. | The editable diagram should show both the draft success path and rejection path, with links to their source. |
+1. On this GitHub page, select **Code → Download ZIP**. Extract the ZIP. Open the extracted folder and find the folder containing `SKILL.md`.
+2. Rename that folder `repin`. Copy the **whole folder**, including its examples and references.
+3. Open your home folder. On macOS use **Finder → Go → Home** and press **Command + Shift + .** to show hidden folders. On Windows enter `%USERPROFILE%` in File Explorer’s address bar.
+4. For **Codex**, place `repin` inside `.agents/skills`. For **Claude Code**, place it inside `.claude/skills`. Create the parent folders if needed. The final path ends in `skills/repin/SKILL.md`.
+5. Start a new assistant session and follow **Your first question** below. To update a downloaded copy later, replace it with a freshly extracted copy.
 
-Run the included example test from the repository root with `python3 -m unittest discover -s examples/booking`. It passes even though the guide conflicts with the implementation. That discrepancy is the point of the demo.
+</details>
 
-See the [worked feature handoff and diagram](examples/booking-handoff.md), [diagram notation and layout guide](references/diagrams.md), and [mode-specific review criteria](references/workflows.md).
+<details>
+<summary><strong>Install with Git on macOS or Linux</strong></summary>
 
-## Learn or plan a feature
+Open Terminal and run:
 
-**Learning software engineering?** Try `$repin /learn walk me through booking cancellation as a beginner`. Predict what happens to a confirmed booking, inspect the rule in code, and design a test for the branch the existing suite misses. Ask for plain English or Roman Urdu. For a self-guided run, use the [booking exercise](examples/learning-and-planning.md#learn).
+```sh
+git clone https://github.com/Jawad-o0/repin.git
+cd repin
+```
 
-**Planning with a small team?** Try `$repin /plan two of us have one week to reduce phone calls about cancellations`. Repin turns the brief into one user journey, acceptance criteria, a division of work and a way to find out whether the feature actually helped. An idea is enough to start. See the [sample first release](examples/learning-and-planning.md#plan).
+For **Codex**:
 
-## Use on your own project
+```sh
+mkdir -p ~/.agents/skills
+ln -s "$PWD" ~/.agents/skills/repin
+```
 
-Try “check this branch for outdated release instructions” or “diagram who calls whom during checkout.” Include an audience or desired output path if you have one. Repin uses the agent's existing repository access. A model and a compatible agent are required. Source inspection alone cannot confirm runtime behavior.
+For **Claude Code**:
 
-Built by Jawad Ali. Contributions are welcome, especially small reproducible examples where a handoff misses a rule, cites the wrong source, or asks an unnecessary question.
+```sh
+mkdir -p ~/.claude/skills
+ln -s "$PWD" ~/.claude/skills/repin
+```
+
+Keep the cloned folder in place. The link points your assistant to it. To update later, run `git pull --ff-only` inside the clone. If the install command says the destination already exists, check which copy is installed before replacing it.
+
+</details>
+
+### Your first question
+
+Start a new session in your assistant. When it asks which project to open, choose the **examples/booking** folder inside your Repin download. Paste the line for your assistant **into its chat box**:
+
+| Assistant | Paste this |
+| --- | --- |
+| Codex | `$repin /check Can a guest cancel a confirmed booking? Explain it in plain English.` |
+| Claude Code | `/repin /check Can a guest cancel a confirmed booking? Explain it in plain English.` |
+
+Look for an answer that identifies the disagreement and points you to both files. Then try the same question in your own project. The words after Repin’s name are yours to change. The five modes work inside Repin’s prompt.
+
+## What you can check yourself
+
+A useful answer points to the project file behind a claim. If Repin finds a test, it should say what that test covers. If it reports that a test **passed**, it should identify the run that produced that result. Where the files disagree about a business decision, you or your team decide which behavior you want.
+
+**Go further:** [Finished guide and diagram](examples/booking-handoff.md) · [One-week pilot example](examples/learning-and-planning.md#plan) · [Drawing rules](references/diagrams.md) · [How the five modes work](SKILL.md)
+
+Built by [Jawad Ali](https://github.com/Jawad-o0). Have an example where Repin missed a rule or asked a confusing question? [Open an issue](https://github.com/Jawad-o0/repin/issues) with a small example you can share publicly.
 
 [MIT license](LICENSE)

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="354" viewBox="0 0 880 354" role="img" aria-labelledby="title desc">
+<title id="title">Repin follows a booking question to its answer</title>
+<desc id="desc">The booking guide allows cancellation after confirmation. The code only allows draft bookings. The team decides which rule it wants.</desc>
+<style>
+text{font-family:system-ui,-apple-system,sans-serif;fill:#173e37}
+.small{font-size:17px;font-weight:650;letter-spacing:.7px}
+.body{font-size:24px;font-weight:580}
+.pulse{animation:trace 4s ease-in-out 1 forwards}
+@keyframes trace{0%{stroke-dashoffset:200}100%{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.pulse{animation:none}}
+</style>
+<rect x="1" y="1" width="878" height="352" rx="22" fill="#f7f6ef" stroke="#b5c8bc"/>
+<path d="M23 1h834q22 0 22 22v77H1V23Q1 1 23 1Z" fill="#123d36"/>
+<text x="36" y="65" style="font-size:47px;font-weight:750;letter-spacing:-2px;fill:#f7f6ef">repin</text>
+<text x="838" y="58" text-anchor="end" style="font-size:20px;fill:#c7e3cc">From the booking demo</text>
+<path d="M49 142v158" stroke="#c6d4c8" stroke-width="4"/>
+<path class="pulse" d="M49 142v158" stroke="#397968" stroke-width="4" stroke-dasharray="200"/>
+<g fill="#173e37"><circle cx="49" cy="141" r="8"/><circle cx="49" cy="218" r="8"/><circle cx="49" cy="295" r="8"/></g>
+<text x="78" y="143" class="small">THE GUIDE</text>
+<text x="78" y="174" class="body">Guests can cancel a confirmed booking.</text>
+<text x="78" y="220" class="small">THE CODE</text>
+<text x="78" y="251" class="body">Only draft bookings can be cancelled.</text>
+<text x="78" y="297" class="small">YOUR DECISION</text>
+<text x="78" y="328" class="body">Which promise should guests be able to rely on?</text>
+</svg>
