@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="354" viewBox="0 0 880 354" role="img" aria-labelledby="title desc">
-<title id="title">Repin follows a booking question to its answer</title>
+<title id="title">TraceTack follows a booking question to its answer</title>
 <desc id="desc">The booking guide allows cancellation after confirmation. The code only allows draft bookings. The team decides which rule it wants.</desc>
 <style>
 text{font-family:system-ui,-apple-system,sans-serif;fill:#332824}
@@ -11,7 +11,7 @@ text{font-family:system-ui,-apple-system,sans-serif;fill:#332824}
 </style>
 <rect x="1" y="1" width="878" height="352" rx="22" fill="#F8F3EC" stroke="#BAAEA3"/>
 <path d="M23 1h834q22 0 22 22v77H1V23Q1 1 23 1Z" fill="#242326"/>
-<text x="36" y="65" style="font-size:47px;font-weight:750;letter-spacing:-2px;fill:#F8F3EC">repin</text>
+<text x="36" y="65" style="font-size:47px;font-weight:750;letter-spacing:-2px;fill:#F8F3EC">tracetack</text>
 <text x="838" y="58" text-anchor="end" style="font-size:20px;fill:#FFC38F">From the booking demo</text>
 <path d="M49 142v158" stroke="#D8C3B2" stroke-width="4"/>
 <path class="pulse" d="M49 142v158" stroke="#AD522C" stroke-width="4" stroke-dasharray="200"/>

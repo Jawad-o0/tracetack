@@ -1,16 +1,16 @@
-<img src="assets/repin-mark.svg" width="76" height="76" alt="Repin logo">
+<img src="assets/tracetack-mark.svg" width="76" height="76" alt="TraceTack logo">
 
-# Repin
+# TraceTack
 
-**What does this app actually do?** Ask Repin in everyday language. It helps your AI assistant trace the answer through a software project, explain it to a teammate, and show where the answer came from.
+**What does this app actually do?** Ask TraceTack in everyday language. It helps your AI assistant trace the answer through a software project, explain it to a teammate, and show where the answer came from.
 
-![Repin booking example. The guide says guests can cancel a confirmed booking. The code allows only draft bookings. The team decides which rule guests should rely on.](assets/booking-demo.svg)
+![TraceTack booking example. The guide says guests can cancel a confirmed booking. The code allows only draft bookings. The team decides which rule guests should rely on.](assets/booking-demo.svg)
 
-**[Try the 30-second challenge](#can-you-spot-the-missing-test)** · **[Set up Repin](#set-up-repin)**
+**[Try the 30-second challenge](#can-you-spot-the-missing-test)** · **[Set up TraceTack](#set-up-tracetack)**
 
 ## Can you spot the missing test?
 
-A guest wants to cancel a confirmed booking. The help guide promises they can. The automated check shows a green tick. **What would you tell the guest?** Pick an answer to reveal what Repin can trace.
+A guest wants to cancel a confirmed booking. The help guide promises they can. The automated check shows a green tick. **What would you tell the guest?** Pick an answer to reveal what TraceTack can trace.
 
 <details>
 <summary>Yes, the guide says they can cancel.</summary>
@@ -27,7 +27,7 @@ The [test](examples/booking/test_booking.py) tries cancelling a draft. It never 
 <details>
 <summary>The app will refuse. We need to decide what guests should be promised.</summary>
 
-Exactly. If confirmed bookings should be cancellable, update the rule and test that case. If only drafts qualify, correct the guide and test the rejection. Repin can show the team where to look. The team owns the policy decision.
+Exactly. If confirmed bookings should be cancellable, update the rule and test that case. If only drafts qualify, correct the guide and test the rejection. TraceTack can show the team where to look. The team owns the policy decision.
 
 [See the finished handoff and diagram](examples/booking-handoff.md)
 </details>
@@ -44,17 +44,24 @@ Exactly. If confirmed bookings should be cancellable, update the rule and test t
 
 For the first three, open the project folder you want your assistant to read. For learning and planning, an idea is enough to start. You can ask for explanations in your own language, including Roman Urdu.
 
-## Set up Repin
+### Two questions to try with your team
 
-Repin is a **skill**: a folder of instructions that an AI assistant can follow. To use it on your own work, you need **Codex** or **Claude Code** set up on your computer and access to the project you want to explore. Reading the examples on this page is free and requires no installation.
+- **Learning?** Type `$tracetack /learn trace cancel a booking`. Follow the action to the line that decides the outcome, then predict what a confirmed guest would see.
+- **Deciding what to build?** Type `$tracetack /plan decide should confirmed guests be able to cancel?`. Compare what each choice means for the guest, the team and the test that proves it works.
+
+[Preview the walkthrough and decision card](examples/trace-and-decide.md)
+
+## Set up TraceTack
+
+TraceTack is a **skill**: a folder of instructions that an AI assistant can follow. To use it on your own work, you need **Codex** or **Claude Code** set up on your computer and access to the project you want to explore. Reading the examples on this page is free and requires no installation.
 
 <details>
 <summary><strong>Download and install without terminal commands</strong></summary>
 
 1. On this GitHub page, select **Code → Download ZIP**. Extract the ZIP. Open the extracted folder and find the folder containing `SKILL.md`.
-2. Rename that folder `repin`. Copy the **whole folder**, including its examples and references.
+2. Rename that folder `tracetack`. Copy the **whole folder**, including its examples and references.
 3. Open your home folder. On macOS use **Finder → Go → Home** and press **Command + Shift + .** to show hidden folders. On Windows enter `%USERPROFILE%` in File Explorer’s address bar.
-4. For **Codex**, place `repin` inside `.agents/skills`. For **Claude Code**, place it inside `.claude/skills`. Create the parent folders if needed. The final path ends in `skills/repin/SKILL.md`.
+4. For **Codex**, place `tracetack` inside `.agents/skills`. For **Claude Code**, place it inside `.claude/skills`. Create the parent folders if needed. The final path ends in `skills/tracetack/SKILL.md`.
 5. Start a new assistant session and follow **Your first question** below. To update a downloaded copy later, replace it with a freshly extracted copy.
 
 </details>
@@ -65,22 +72,22 @@ Repin is a **skill**: a folder of instructions that an AI assistant can follow. 
 Open Terminal and run:
 
 ```sh
-git clone https://github.com/Jawad-o0/repin.git
-cd repin
+git clone https://github.com/Jawad-o0/tracetack.git
+cd tracetack
 ```
 
 For **Codex**:
 
 ```sh
 mkdir -p ~/.agents/skills
-ln -s "$PWD" ~/.agents/skills/repin
+ln -s "$PWD" ~/.agents/skills/tracetack
 ```
 
 For **Claude Code**:
 
 ```sh
 mkdir -p ~/.claude/skills
-ln -s "$PWD" ~/.claude/skills/repin
+ln -s "$PWD" ~/.claude/skills/tracetack
 ```
 
 Keep the cloned folder in place. The link points your assistant to it. To update later, run `git pull --ff-only` inside the clone. If the install command says the destination already exists, check which copy is installed before replacing it.
@@ -89,21 +96,21 @@ Keep the cloned folder in place. The link points your assistant to it. To update
 
 ### Your first question
 
-Start a new session in your assistant. When it asks which project to open, choose the **examples/booking** folder inside your Repin download. Paste the line for your assistant **into its chat box**:
+Start a new session in your assistant. When it asks which project to open, choose the **examples/booking** folder inside your TraceTack download. Paste the line for your assistant **into its chat box**:
 
 | Assistant | Paste this |
 | --- | --- |
-| Codex | `$repin /check Can a guest cancel a confirmed booking? Explain it in plain English.` |
-| Claude Code | `/repin /check Can a guest cancel a confirmed booking? Explain it in plain English.` |
+| Codex | `$tracetack /check Can a guest cancel a confirmed booking? Explain it in plain English.` |
+| Claude Code | `/tracetack /check Can a guest cancel a confirmed booking? Explain it in plain English.` |
 
-Look for an answer that identifies the disagreement and points you to both files. Then try the same question in your own project. The words after Repin’s name are yours to change. The five modes work inside Repin’s prompt.
+Look for an answer that identifies the disagreement and points you to both files. Then try the same question in your own project. The words after TraceTack’s name are yours to change. The five modes work inside TraceTack’s prompt.
 
 ## What you can check yourself
 
-A useful answer points to the project file behind a claim. If Repin finds a test, it should say what that test covers. If it reports that a test **passed**, it should identify the run that produced that result. Where the files disagree about a business decision, you or your team decide which behavior you want.
+A useful answer points to the project file behind a claim. If TraceTack finds a test, it should say what that test covers. If it reports that a test **passed**, it should identify the run that produced that result. Where the files disagree about a business decision, you or your team decide which behavior you want.
 
 **Go further:** [Finished guide and diagram](examples/booking-handoff.md) · [One-week pilot example](examples/learning-and-planning.md#plan) · [Drawing rules](references/diagrams.md) · [How the five modes work](SKILL.md)
 
-Built by [Jawad Ali](https://github.com/Jawad-o0). Have an example where Repin missed a rule or asked a confusing question? [Open an issue](https://github.com/Jawad-o0/repin/issues) with a small example you can share publicly.
+Built by [Jawad Ali](https://github.com/Jawad-o0). Have an example where TraceTack missed a rule or asked a confusing question? [Open an issue](https://github.com/Jawad-o0/tracetack/issues) with a small example you can share publicly.
 
 [MIT license](LICENSE)

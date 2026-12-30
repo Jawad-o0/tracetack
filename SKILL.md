@@ -1,9 +1,9 @@
 ---
-name: repin
+name: tracetack
 description: Build source-linked feature handoffs, editable diagrams, and documentation consistency reviews from an existing repository. Use for documenting current behavior, explaining a workflow to a teammate, or checking whether requirements, diagrams, code and tests agree after a change. Teach software engineering through a feature or help a small team scope its first testable release.
 ---
 
-# Repin
+# TraceTack
 
 Accept doc, diagram, check, learn and plan as modes, including /doc, /diagram, /check, /learn and /plan in the user's message. Infer the mode from ordinary language too. Work in the user's target project. Paths below the skill's examples directory are practice data.
 
@@ -48,6 +48,10 @@ Read the [mode guide](references/workflows.md#teach-through-an-example) for the 
 
 Teach one engineering decision through a feature the learner cares about. Use their requested language and level. Start from a user action, state one rule in plain language, and ask the learner to predict a concrete outcome before showing the implementation. In guided mode pause for their prediction. In self-study mode include the answer below the exercise. Trace the rule to a small piece of code and a test, then ask the learner to change one condition and explain which requirement, code path and assertion would change. Give feedback on their reasoning. When there is no project yet, use a clearly labelled hypothetical example or the bundled booking exercise. Build toward the user's learning goal one step at a time, from requirement to design, implementation and verification. A teaching prompt normally produces a conversation or exercise. Modify the learner's project when they request an implementation.
 
+### /learn trace <action>
+
+Start at the specific user action or the earliest available entry point. Follow the actual screen or caller, rule, persistence operation and visible result. For each step give a short plain-language sentence and a relative source link with its symbol or GitHub line anchor. Say which steps lack evidence. At the first branch that changes the outcome, pause for one prediction before revealing the answer in guided mode. On the next turn, explain both paths, show which test covers which path and suggest a safe way to reproduce the result. In self-study mode put the answer below the question.
+
 ## plan
 
 Read the [mode guide](references/workflows.md#plan-a-pilot) for the applicable rules and completion checks.
@@ -57,3 +61,7 @@ Turn an idea or change into a first release a small team can demonstrate. Identi
 Give one end-to-end user journey, a measurable sign it helps the user, what fits this release and what can wait. Distinguish the product hypothesis from acceptance criteria for working software. Write observable criteria for a normal outcome and an important exception. Order the smallest delivery tasks by dependency, suggest ownership using the roles actually available, and name the evidence that would let the team demo the result. Label suggested metrics, estimates and ownership as proposals. For an existing project, identify what can be reused and link it. Default to a brief in chat unless a file is requested.
 
 For all modes verify relative link targets from the finished file, re-read the result as its intended audience, and identify unresolved decisions once.
+
+### /plan decide <rule or feature>
+
+Use this mode when a product decision has competing interpretations. Show the evidence for the disagreement and name the single decision in customer language. Give a short decision card with one row per credible option and columns for the customer experience, the team's change and a specific acceptance check. Mark estimates and recommendations as proposals. Identify who should decide if known and ask which rule to adopt. Record an outcome only once confirmed. For ideas without code, label the card as a proposal and work from the supplied brief.
