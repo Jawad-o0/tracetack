@@ -1,11 +1,13 @@
 ---
 name: repin
-description: Build source-linked feature handoffs, editable diagrams, and documentation consistency reviews from an existing repository. Use for documenting current behavior, explaining a workflow to a teammate, or checking whether requirements, diagrams, code and tests agree after a change.
+description: Build source-linked feature handoffs, editable diagrams, and documentation consistency reviews from an existing repository. Use for documenting current behavior, explaining a workflow to a teammate, or checking whether requirements, diagrams, code and tests agree after a change. Teach software engineering through a feature or help a small team scope its first testable release.
 ---
 
 # Repin
 
-Accept doc, diagram and check as modes, including /doc, /diagram and /check in the user's message. Infer the mode from ordinary language too. Work in the user's target project. Paths below the skill's examples directory are practice data.
+Accept doc, diagram, check, learn and plan as modes, including /doc, /diagram, /check, /learn and /plan in the user's message. Infer the mode from ordinary language too. Work in the user's target project. Paths below the skill's examples directory are practice data.
+
+For an idea without a repository, start from the supplied brief. Label proposed examples and assumptions explicitly. Apply source tracing to existing project behavior.
 
 ## Trace one feature
 
@@ -27,5 +29,15 @@ Choose the view by the question. External exchanges suggest context, actor goals
 ## check
 
 Review by default. Report the affected rule, conflicting evidence, practical effect and smallest correction or open decision. Prioritize discrepancies that could mislead a reader or change a release decision. Include missing coverage when material. Distinguish “contradicted” from “no supporting evidence found in the inspected scope.” Where everything agrees, name the rule and scope actually checked. For a requested repair, update the agreed artifacts and verify their consistency. A documentation request alone does not authorize changing application behavior.
+
+## learn
+
+Teach one engineering decision through a feature the learner cares about. Use their requested language and level. Start from a user action, state one rule in plain language, and ask the learner to predict a concrete outcome before showing the implementation. In guided mode pause for their prediction. In self-study mode include the answer below the exercise. Trace the rule to a small piece of code and a test, then ask the learner to change one condition and explain which requirement, code path and assertion would change. Give feedback on their reasoning. When there is no project yet, use a clearly labelled hypothetical example or the bundled booking exercise. Build toward the user's learning goal one step at a time, from requirement to design, implementation and verification. A teaching prompt normally produces a conversation or exercise. Modify the learner's project when they request an implementation.
+
+## plan
+
+Turn an idea or change into a first release a small team can demonstrate. Identify the first user, the problem they experience, the team's available time and the decision most likely to waste work if guessed. Reuse details already supplied. Ask a focused question if its answer changes scope. Offer a provisional plan while that decision is open.
+
+Give one end-to-end user journey, a measurable sign it helps the user, what fits this release and what can wait. Distinguish the product hypothesis from acceptance criteria for working software. Write observable criteria for a normal outcome and an important exception. Order the smallest delivery tasks by dependency, suggest ownership using the roles actually available, and name the evidence that would let the team demo the result. Label suggested metrics, estimates and ownership as proposals. For an existing project, identify what can be reused and link it. Default to a brief in chat unless a file is requested.
 
 For all modes verify relative link targets from the finished file, re-read the result as its intended audience, and identify unresolved decisions once.
