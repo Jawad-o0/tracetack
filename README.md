@@ -2,11 +2,13 @@
 
 # TraceTack
 
+**Understand the feature. Find the evidence. Keep the guide accurate.**
+
 **What does this app actually do?** Ask TraceTack in everyday language. It helps your AI assistant trace the answer through a software project, explain it to a teammate, and show where the answer came from.
 
 ![TraceTack booking example. The guide says guests can cancel a confirmed booking. The code allows only draft bookings. The team decides which rule guests should rely on.](assets/booking-demo.svg)
 
-**[Try the 30-second challenge](#can-you-spot-the-missing-test)** · **[Set up TraceTack](#set-up-tracetack)**
+**[Try the demo](#can-you-spot-the-missing-test)** · **[Choose a mode](#five-things-you-can-ask)** · **[Install](#set-up-tracetack)** · **[Contribute](CONTRIBUTING.md)**
 
 ## Can you spot the missing test?
 
@@ -50,6 +52,10 @@ For the first three, open the project folder you want your assistant to read. Fo
 - **Deciding what to build?** Type `$tracetack /plan decide should confirmed guests be able to cancel?`. Compare what each choice means for the guest, the team and the test that proves it works.
 
 [Preview the walkthrough and decision card](examples/trace-and-decide.md)
+
+### When the project changes
+
+Try `$tracetack /check since handoff` on a guide created with a source revision. TraceTack compares the rule you documented with the code you have today. A renamed file may need a new link. A new cancellation policy may need a different sentence and a new test. You can try both cases in the [maintainer exercises](evaluations/README.md).
 
 ## Set up TraceTack
 
@@ -113,8 +119,10 @@ A useful answer points to the project file behind a claim. If TraceTack finds a 
 
 Built by [Jawad Ali](https://github.com/Jawad-o0). Have an example where TraceTack missed a rule or asked a confusing question? [Open an issue](https://github.com/Jawad-o0/tracetack/issues) with a small example you can share publicly.
 
-[MIT license](LICENSE)
+## What has been verified
 
-### When the project changes
+The included Python example runs locally. A live Codex review identified a renamed file, a changed cancellation rule and the limits of the existing test. Additional exercises for learning, planning and diagrams are provided for repeatable evaluation. Claude Code activation and the full exercise suite still need live verification.
 
-Try `$tracetack /check since handoff` on a guide created with a source revision. TraceTack compares the rule you documented with the code you have today. A renamed file may need a new link. A new cancellation policy may need a different sentence and a new test. You can try both cases in the [maintainer exercises](evaluations/README.md).
+TraceTack is free under the [MIT license](LICENSE). Your assistant's own access and usage charges apply. Project files are read through the assistant you use, so its data settings apply too.
+
+[Contribution guide](CONTRIBUTING.md) · [Evaluation exercises](evaluations/README.md)

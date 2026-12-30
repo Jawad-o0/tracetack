@@ -11,8 +11,8 @@ text{font-family:system-ui,-apple-system,sans-serif;fill:#332824}
 </style>
 <rect x="1" y="1" width="878" height="352" rx="22" fill="#F8F3EC" stroke="#BAAEA3"/>
 <path d="M23 1h834q22 0 22 22v77H1V23Q1 1 23 1Z" fill="#242326"/>
-<text x="36" y="65" style="font-size:47px;font-weight:750;letter-spacing:-2px;fill:#F8F3EC">tracetack</text>
-<text x="838" y="58" text-anchor="end" style="font-size:20px;fill:#FFC38F">From the booking demo</text>
+<text x="36" y="65" style="font-size:40px;font-weight:750;letter-spacing:-2px;fill:#F8F3EC">tracetack</text>
+<text x="620" y="58" style="font-size:20px;fill:#FFC38F">From the booking demo</text>
 <path d="M49 142v158" stroke="#D8C3B2" stroke-width="4"/>
 <path class="pulse" d="M49 142v158" stroke="#AD522C" stroke-width="4" stroke-dasharray="200"/>
 <g fill="#332824"><circle cx="49" cy="141" r="8"/><circle cx="49" cy="218" r="8"/><circle cx="49" cy="295" r="8"/></g>
