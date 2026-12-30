@@ -1,0 +1,27 @@
+diff --git a/booking.py b/policy.py
+similarity index 78%
+rename from booking.py
+rename to policy.py
+index 2a26745..81a00d1 100644
+--- a/booking.py
++++ b/policy.py
+@@ -2,6 +2,6 @@
+ 
+ 
+ def cancel(status):
+-    if status != "draft":
++    if status not in ("draft", "confirmed"):
+         raise ValueError("Only draft bookings can be cancelled")
+     return "cancelled"
+diff --git a/test_booking.py b/test_booking.py
+index dedee8b..711687a 100644
+--- a/test_booking.py
++++ b/test_booking.py
+@@ -1,6 +1,6 @@
+ import unittest
+ 
+-from booking import cancel
++from policy import cancel
+ 
+ 
+ class CancellationTests(unittest.TestCase):

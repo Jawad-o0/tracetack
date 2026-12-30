@@ -26,7 +26,10 @@ def validate():
             if not target.exists():
                 errors.append(f"{file.relative_to(ROOT)}: missing {url}")
                 continue
-            if anchor and target.suffix == ".md":
+            if anchor and re.fullmatch(r"L\d+", anchor):
+                if int(anchor[1:]) > len(target.read_text().splitlines()):
+                    errors.append(f"{file.relative_to(ROOT)}: missing line {url}")
+            elif anchor and target.suffix == ".md":
                 headings = [
                     re.sub(r"[^\w\- ]", "", line.lstrip("# ").lower()).replace(" ", "-")
                     for line in target.read_text().splitlines()

@@ -1,5 +1,7 @@
 # TraceTack
 
+[![Repository checks](https://github.com/Jawad-o0/tracetack/actions/workflows/validate.yml/badge.svg)](https://github.com/Jawad-o0/tracetack/actions/workflows/validate.yml)
+
 ![Make your project make sense. TraceTack connects the guide's promise to the code and helps your team decide what needs to change.](assets/hero.svg)
 
 Ask TraceTack in everyday language. It helps your AI assistant explain a software project, draw how it works, and show the files behind its answers.
@@ -120,6 +122,14 @@ A useful answer points to the project file behind a claim. If TraceTack finds a 
 **Go further:** [Finished guide and diagram](examples/booking-handoff.md) · [One-week pilot example](examples/learning-and-planning.md#plan) · [Drawing rules](references/diagrams.md) · [How the five modes work](SKILL.md)
 
 Built by [Jawad Ali](https://github.com/Jawad-o0). Have an example where TraceTack missed a rule or asked a confusing question? [Open an issue](https://github.com/Jawad-o0/tracetack/issues) with a small example you can share publicly.
+
+## A finding you can reproduce
+
+In a recorded Codex review, TraceTack caught a cancellation message that still described the old rule and a passing test that covered only drafts. It also noticed that the guide promised a saved change while the function only returned a value.
+
+[Read the exact prompt and saved response](evaluations/review/README.md). The example includes the changed code, its test and a command to run it yourself.
+
+The badge above checks repository links, skill metadata, SVG syntax and the two example test suites. Agent behavior is documented separately in the recorded evaluation.
 
 ## What has been verified
 
