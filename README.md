@@ -1,12 +1,14 @@
-<img src="assets/tracetack-mark.svg" width="76" height="76" alt="TraceTack logo">
-
 # TraceTack
 
-**Understand the feature. Find the evidence. Keep the guide accurate.**
+![Make your project make sense. TraceTack connects the guide's promise to the code and helps your team decide what needs to change.](assets/hero.svg)
 
-**What does this app actually do?** Ask TraceTack in everyday language. It helps your AI assistant trace the answer through a software project, explain it to a teammate, and show where the answer came from.
+Ask TraceTack in everyday language. It helps your AI assistant explain a software project, draw how it works, and show the files behind its answers.
 
-![TraceTack booking example. The guide says guests can cancel a confirmed booking. The code allows only draft bookings. The team decides which rule guests should rely on.](assets/booking-demo.svg)
+Try this in Codex after [installation](#set-up-tracetack):
+
+```text
+$tracetack /check can guests cancel a booking?
+```
 
 **[Try the demo](#can-you-spot-the-missing-test)** · **[Choose a mode](#five-things-you-can-ask)** · **[Install](#set-up-tracetack)** · **[Contribute](CONTRIBUTING.md)**
 
@@ -111,7 +113,7 @@ Start a new session in your assistant. When it asks which project to open, choos
 
 Look for an answer that identifies the disagreement and points you to both files. Then try the same question in your own project. The words after TraceTack’s name are yours to change. The five modes work inside TraceTack’s prompt.
 
-## What you can check yourself
+## Every explanation starts with evidence
 
 A useful answer points to the project file behind a claim. If TraceTack finds a test, it should say what that test covers. If it reports that a test **passed**, it should identify the run that produced that result. Where the files disagree about a business decision, you or your team decide which behavior you want.
 

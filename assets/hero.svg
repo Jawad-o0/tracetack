@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
+<title id="title">TraceTack. Make your project make sense.</title>
+<desc id="desc">A graphite and copper poster. A line connects the guide's promise that confirmed bookings can be cancelled to the code's draft-only rule. TraceTack helps a team find the disagreement and decide what to change.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#29272A"/><stop offset=".6" stop-color="#19191C"/><stop offset="1" stop-color="#242124"/></linearGradient>
+<linearGradient id="copper" x2=".8" y2="1"><stop stop-color="#FFD0A1"/><stop offset=".55" stop-color="#FFA16B"/><stop offset="1" stop-color="#D97548"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#B4A59D" stroke-opacity=".055"/></pattern>
+</defs>
+<rect width="1200" height="660" rx="20" fill="url(#bg)"/>
+<rect x="660" width="540" height="660" fill="url(#grid)"/>
+<g fill="none" stroke="#C5ACA0" stroke-opacity=".09">
+<circle cx="950" cy="310" r="265"/><circle cx="950" cy="310" r="220"/>
+<path d="M660 310h540M950 44v532"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<g transform="translate(45 34) scale(.51)">
+<path d="M24 24h39l11 11v15L48 76 34 62l9-9 5 5 13-13V37H24z" fill="url(#copper)"/>
+<path d="M24 44h20l-9 9H24z" fill="#F6EEE5"/>
+</g>
+<text x="98" y="65" font-size="23" font-weight="700" letter-spacing="-.5" fill="#F6EEE5">tracetack</text>
+<path d="M52 97H1148" stroke="#484144"/>
+<text x="1148" y="63" text-anchor="end" font-size="13" letter-spacing="2" fill="#BAAEA9">FOLLOW THE EVIDENCE</text>
+
+<text x="51" y="204" font-size="76" font-weight="750" letter-spacing="-4" fill="#F6EEE5">Make your</text>
+<text x="51" y="286" font-size="76" font-weight="750" letter-spacing="-4" fill="#F6EEE5">project</text>
+<text x="51" y="368" font-size="76" font-weight="750" letter-spacing="-4" fill="url(#copper)">make sense.</text>
+<path d="M55 398h64" stroke="#EFA071" stroke-width="3"/>
+<text x="53" y="445" font-size="22" fill="#CCC2BD">Clear docs. Useful diagrams.</text>
+<text x="53" y="477" font-size="22" fill="#CCC2BD">Answers you can trace back to code.</text>
+
+<path d="M725 255v52q0 14 14 14h340q14 0 14 14v97" fill="none" stroke="#EB9E6F" stroke-width="2"/>
+<circle cx="725" cy="255" r="5" fill="#FFC496"/>
+
+<rect x="681" y="141" width="451" height="119" rx="7" fill="#302C2E" stroke="#63514A"/>
+<path d="M682 142h3v117h-3" fill="#EB9E6F"/>
+<text x="706" y="172" font-size="12" letter-spacing="2" fill="#F3B589">THE GUIDE</text>
+<text x="706" y="208" font-size="22" font-weight="600" fill="#F6EEE5">“Confirmed bookings</text>
+<text x="706" y="237" font-size="22" font-weight="600" fill="#F6EEE5">can be cancelled.”</text>
+
+<rect x="708" y="287" width="451" height="115" rx="7" fill="#211F22" stroke="#5C5556"/>
+<text x="733" y="318" font-size="12" letter-spacing="2" fill="#BEB4B0">THE CODE</text>
+<text x="733" y="353" font-family="monospace" font-size="18" fill="#F9B17F">if status != "draft":</text>
+<text x="754" y="380" font-family="monospace" font-size="18" fill="#E5DAD3">raise ValueError</text>
+
+<rect x="681" y="430" width="451" height="74" rx="7" fill="url(#copper)"/>
+<text x="706" y="458" font-size="12" font-weight="700" letter-spacing="1.5" fill="#45281E">A DECISION YOUR TEAM CAN MAKE</text>
+<text x="706" y="487" font-size="21" font-weight="700" fill="#271C19">Update the promise or change the rule?</text>
+
+<path d="M52 545H1148" stroke="#484144"/>
+<text x="53" y="583" font-size="12" letter-spacing="1.5" fill="#BEB4B0">OPEN YOUR PROJECT. ASK YOUR ASSISTANT.</text>
+<text x="53" y="620" font-family="monospace" font-size="20" fill="#F3B589">$tracetack /check can guests cancel a booking?</text>
+</g>
+</svg>
