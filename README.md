@@ -1,16 +1,36 @@
+<img src="assets/repin-mark.svg" width="76" height="76" alt="Repin logo">
+
 # Repin
 
 **What does this app actually do?** Ask Repin in everyday language. It helps your AI assistant trace the answer through a software project, explain it to a teammate, and show where the answer came from.
 
 ![Repin booking example. The guide says guests can cancel a confirmed booking. The code allows only draft bookings. The team decides which rule guests should rely on.](assets/booking-demo.svg)
 
-**[Explore the booking example](examples/booking-handoff.md)** · **[Try the beginner exercise](examples/learning-and-planning.md#learn)** · **[Set up Repin](#set-up-repin)**
+**[Try the 30-second challenge](#can-you-spot-the-missing-test)** · **[Set up Repin](#set-up-repin)**
 
-## See it work before installing anything
+## Can you spot the missing test?
 
-Imagine you run a booking service. A guest calls to cancel. Your guide says they can, but the app refuses. You want to know what to tell them.
+A guest wants to cancel a confirmed booking. The help guide promises they can. The automated check shows a green tick. **What would you tell the guest?** Pick an answer to reveal what Repin can trace.
 
-In the [sample project](examples/booking), Repin can point you to the exact rule that blocks cancellation. It can also show why the existing automated check passed: the check tried cancelling a *draft*, while your guest had a *confirmed* booking. Now your team has a specific decision to make. Should the app accept that cancellation, or should the guide promise less?
+<details>
+<summary>Yes, the guide says they can cancel.</summary>
+
+That is the promise in the [guide](examples/booking/guide.md). The [cancellation rule](examples/booking/booking.py) rejects a confirmed booking. The guest would get an error.
+</details>
+
+<details>
+<summary>Yes, the check passed.</summary>
+
+The [test](examples/booking/test_booking.py) tries cancelling a draft. It never tries a confirmed booking. Both the green tick and the guest's complaint can be true.
+</details>
+
+<details>
+<summary>The app will refuse. We need to decide what guests should be promised.</summary>
+
+Exactly. If confirmed bookings should be cancellable, update the rule and test that case. If only drafts qualify, correct the guide and test the rejection. Repin can show the team where to look. The team owns the policy decision.
+
+[See the finished handoff and diagram](examples/booking-handoff.md)
+</details>
 
 ## Five things you can ask
 
