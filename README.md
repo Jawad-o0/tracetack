@@ -8,8 +8,6 @@
 
 **[Try the 30-second challenge](#can-you-spot-the-missing-test)** · **[Set up Repin](#set-up-repin)**
 
-![Repin logo palette comparison. Left to right: Graphite + Copper, Carbon + Lime, and Slate + Ice Blue.](assets/palette-preview.svg)
-
 ## Can you spot the missing test?
 
 A guest wants to cancel a confirmed booking. The help guide promises they can. The automated check shows a green tick. **What would you tell the guest?** Pick an answer to reveal what Repin can trace.
