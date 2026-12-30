@@ -1,0 +1,31 @@
+---
+name: repin
+description: Build source-linked feature handoffs, editable diagrams, and documentation consistency reviews from an existing repository. Use for documenting current behavior, explaining a workflow to a teammate, or checking whether requirements, diagrams, code and tests agree after a change.
+---
+
+# Repin
+
+Accept doc, diagram and check as modes, including /doc, /diagram and /check in the user's message. Infer the mode from ordinary language too. Work in the user's target project. Paths below the skill's examples directory are practice data.
+
+## Trace one feature
+
+1. Identify the reader, feature and requested output from the prompt. Use existing project conventions. If the target is ambiguous enough to change the deliverable, ask a focused question. Otherwise proceed.
+2. Start at the feature's actual entry point (route, command, event or public function). Follow calls through relevant guards, state changes, writes and returned results. Check configuration and alternate entry points when they could change the answer. Narrow a large repo by feature. In a change review, use the requested diff as a starting point and inspect affected callers, docs and tests.
+3. Independently locate stated requirements and tests for the same rule. Read test assertions and fixtures. Identify mocks and what they leave untested. A method name or matching requirement ID alone establishes little.
+4. Link each consequential claim to the closest relevant file and named symbol, heading or test. Use relative links from the output file so they work on GitHub. For a claim about another revision, identify that revision. For dirty working trees label the working copy. Keep examples free of private records, credentials and machine-specific paths.
+5. Give current behavior, intended behavior and test evidence distinct wording. Reading an assertion supports “test exists.” Report “passed” only with an observed run or attributable run record, including scope and version if known. If runtime verification is unavailable, report the specific limit. Before executing project commands, inspect what they do and use a suitable local test environment.
+6. If sources conflict, present both with links. Ask about policy only when the answer would change the handoff. Continue the independent parts. If the user confirms intent, record it in the requested artifact with its implementation status. Keep existing business decisions and user-authored prose intact unless a requested edit changes them.
+
+## doc
+
+Use the user's requested format, audience and scope. Default to a short Markdown handoff. Cover the trigger, actor, successful outcome and the meaningful exceptions that a reader needs to operate, change or test the feature. Show where the behavior lives and how someone could reproduce it. Add a setup section, requirements table or diagram only when the task warrants it. For a proposed feature explicitly label intended behavior. Update an existing relevant guide when requested. For a new file follow the repository's documentation layout, or use docs/<feature>.md.
+
+## diagram
+
+Choose the view by the question. External exchanges suggest context, actor goals suggest use cases, structure suggests class, calls over time suggest sequence, decisions in a workflow suggest activity, and allowed changes of a single object suggest state. Honor an explicit choice. Default to editable Mermaid inside Markdown. Use PlantUML when formal UML notation is required and Mermaid flowcharts would be a loose approximation. Include a short source map outside the diagram linking important participants, decisions or transitions to their evidence. Keep inferred or proposed paths visibly labelled. Check every edge against the source, including failure paths. Validate with an available renderer when practical and describe what was checked accurately.
+
+## check
+
+Review by default. Report the affected rule, conflicting evidence, practical effect and smallest correction or open decision. Prioritize discrepancies that could mislead a reader or change a release decision. Include missing coverage when material. Distinguish “contradicted” from “no supporting evidence found in the inspected scope.” Where everything agrees, name the rule and scope actually checked. For a requested repair, update the agreed artifacts and verify their consistency. A documentation request alone does not authorize changing application behavior.
+
+For all modes verify relative link targets from the finished file, re-read the result as its intended audience, and identify unresolved decisions once.
