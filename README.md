@@ -121,7 +121,7 @@ Built by [Jawad Ali](https://github.com/Jawad-o0). Have an example where TraceTa
 
 ## What has been verified
 
-The included Python example runs locally. A live Codex review identified a renamed file, a changed cancellation rule and the limits of the existing test. Additional exercises for learning, planning and diagrams are provided for repeatable evaluation. Claude Code activation and the full exercise suite still need live verification.
+The included Python example runs locally. A live Codex review identified a renamed file, a changed cancellation rule and the limits of the existing test. A second live Codex run produced a source-linked handoff, a diagram, a self-study trace and a pilot decision card. The diagram was checked against source without rendering. The lesson revealed its rule too early, so its instructions were tightened after review. Guided conversation behavior after that correction and Claude Code activation remain unverified.
 
 TraceTack is free under the [MIT license](LICENSE). Your assistant's own access and usage charges apply. Project files are read through the assistant you use, so its data settings apply too.
 
