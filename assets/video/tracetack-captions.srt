@@ -1,0 +1,67 @@
+1
+00:00:00,350 --> 00:00:01,900
+Building something?
+
+2
+00:00:02,500 --> 00:00:03,550
+Where do you start?
+
+3
+00:00:04,200 --> 00:00:06,450
+TraceTack helps you plan the feature,
+
+4
+00:00:06,550 --> 00:00:07,650
+split the work,
+
+5
+00:00:07,850 --> 00:00:09,650
+and agree on what done means.
+
+6
+00:00:10,200 --> 00:00:11,200
+Already building?
+
+7
+00:00:11,550 --> 00:00:13,400
+Ask it to explain your project
+
+8
+00:00:13,400 --> 00:00:15,550
+with clear docs and diagrams.
+
+9
+00:00:16,100 --> 00:00:17,800
+Then check what doesn’t agree.
+
+10
+00:00:18,000 --> 00:00:19,650
+The guide allows cancellations.
+
+11
+00:00:19,750 --> 00:00:20,900
+The code blocks them.
+
+12
+00:00:21,050 --> 00:00:24,300
+And the test only checks drafts.
+
+13
+00:00:25,550 --> 00:00:26,500
+See the gap.
+
+14
+00:00:26,700 --> 00:00:27,650
+Choose the rule.
+
+15
+00:00:27,800 --> 00:00:29,850
+Give your team a clear next step.
+
+16
+00:00:30,100 --> 00:00:30,950
+TraceTack.
+
+17
+00:00:32,050 --> 00:00:34,250
+Make your project make sense.

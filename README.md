@@ -6,6 +6,17 @@
 
 Ask TraceTack in everyday language. It helps your AI assistant explain a software project, draw how it works, and show the files behind its answers.
 
+
+<p align="center">
+  <a href="assets/video/tracetack-vertical.mp4">
+    <img src="assets/video/tracetack-vertical-cover.png" width="300" alt="Watch the 35-second TraceTack introduction: plan a feature, document its flow and check what does not agree." />
+  </a>
+  <br />
+  <strong><a href="assets/video/tracetack-vertical.mp4">▶ Watch TraceTack in 35 seconds</a></strong>
+  <br />
+  Planning, clear docs and a real example — with voiceover and captions.
+</p>
+
 Try this in Codex after [installation](#set-up-tracetack):
 
 ```text
